@@ -1,18 +1,17 @@
 # 🚀 500 Projects Challenge — HTML, CSS & JavaScript
 
-A hands-on daily coding challenge building **500 frontend projects** from scratch using **HTML5**, **CSS3**, and **Vanilla JavaScript** (plus occasional Three.js / Canvas experiments) to master UI/UX design, DOM logic, animations, and client-side engineering.
+A hands-on frontend UI/UX learning and showcase repository working toward **500 HTML5, CSS3, and Vanilla JavaScript experiments**—combining original builds with attributed CodePen/template studies to practice responsive layouts, animations, Canvas/WebGL, and DOM engineering.
 
-> **Live Preview Gallery:** **https://nomaan5541.github.io/500-Project-challange/**  
-> **Current Progress:** **298 / 500** project pages live on GitHub Pages.
+> **Live Preview Gallery:** https://nomaan5541.github.io/500-Project-challange/  
+> **Current Progress:** **302 / 500** project pages live on GitHub Pages.
 
 ---
 
 ## 📌 Objectives
 
-- Build strong problem-solving and UI implementation habits through daily practice
-- Master responsive layouts (Flexbox, CSS Grid, mobile-first design) and CSS animations
-- Deepen Vanilla JavaScript skills: DOM manipulation, events, Canvas/WebGL, state, and `localStorage`
-- Practice clean project organization and client-side input/data safety
+- Practice UI implementation, responsive CSS layouts (Flexbox, Grid), and keyframe/3D animations
+- Strengthen Vanilla JavaScript skills: DOM state, events, Canvas/WebGL shaders, and `localStorage`
+- Maintain clear attribution, open licensing boundaries, and automated structure verification
 
 ---
 
@@ -20,32 +19,46 @@ A hands-on daily coding challenge building **500 frontend projects** from scratc
 
 | Technology | Role |
 | --- | --- |
-| **HTML5** | Semantic structure, Canvas, SVG, and media |
-| **CSS3** | Responsive layouts, 3D transforms, keyframe animations, themes |
-| **JavaScript (ES6+)** | Interactivity, game loops, state management, `localStorage` |
-| **Three.js / WebGL** | Interactive 3D scenes & effects (selected projects) |
+| **HTML5** | Semantic markup, SVG, Canvas, and media |
+| **CSS3** | Responsive layouts, 3D transforms, animations, and theming |
+| **JavaScript (ES6+)** | Interactivity, animation loops, state management, `localStorage` |
+| **Three.js / WebGL** | Interactive 3D scenes and shaders (selected demos) |
 
 ---
 
-## ▶️ Running Any Project Locally
+## ▶️ Running Locally & Verification
 
 1. Clone the repository:
    ```bash
    git clone https://github.com/nomaan5541/500-Project-challange.git
    cd 500-Project-challange
    ```
-2. Open root `index.html` for the searchable gallery, or open any project folder's `index.html` in your browser.
+2. Start a local static server (recommended so ES module demos load cleanly):
+   ```bash
+   python -m http.server 8000
+   ```
+3. Open `http://localhost:8000` for the searchable gallery, or open any project folder directly.
+4. Run repository integrity checks:
+   ```bash
+   python scripts/verify_repo.py
+   ```
 
 ---
 
-## 🌐 All Project Page URLs (298 Projects)
+## 📄 Licensing & Attribution
+
+- Original repository files (`index.html`, `README.md`, governance files, scripts, and original demos authored by `nomaan5541`) are licensed under the [MIT License](LICENSE).
+- Demos adapted from or referencing upstream authors retain their original notices and are documented in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+- Contributions must follow [`CONTRIBUTING.md`](CONTRIBUTING.md); security or attribution requests can be filed via [`SECURITY.md`](SECURITY.md).
+
+---
+
+## 🌐 All Project Page URLs (302 Projects)
 
 | # | Folder | Live Page URL | Source |
 | --- | --- | --- | --- |
 | 02 | `02-Animated-3D-Weather-Widget` | https://nomaan5541.github.io/500-Project-challange/02-Animated-3D-Weather-Widget/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/02-Animated-3D-Weather-Widget) |
 | 03 | `03-Cyberspace-Portal` | https://nomaan5541.github.io/500-Project-challange/03-Cyberspace-Portal/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/03-Cyberspace-Portal) |
-| - | `3D Animation Bee` | https://nomaan5541.github.io/500-Project-challange/3D%20Animation%20Bee/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/3D%20Animation%20Bee) |
-| - | `3D Card Animation` | https://nomaan5541.github.io/500-Project-challange/3D%20Card%20Animation/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/3D%20Card%20Animation) |
 | 04 | `04-Deadline-Loading` | https://nomaan5541.github.io/500-Project-challange/04-Deadline-Loading/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/04-Deadline-Loading) |
 | 05 | `05-Flowers` | https://nomaan5541.github.io/500-Project-challange/05-Flowers/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/05-Flowers) |
 | 06 | `06-Glowy-Hover-Effect` | https://nomaan5541.github.io/500-Project-challange/06-Glowy-Hover-Effect/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/06-Glowy-Hover-Effect) |
@@ -66,7 +79,6 @@ A hands-on daily coding challenge building **500 frontend projects** from scratc
 | 21 | `21-Flex-Expand-on-Hover` | https://nomaan5541.github.io/500-Project-challange/21-Flex-Expand-on-Hover/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/21-Flex-Expand-on-Hover) |
 | 22 | `22-Glow-Effect-to-LineBasicMaterial` | https://nomaan5541.github.io/500-Project-challange/22-Glow-Effect-to-LineBasicMaterial/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/22-Glow-Effect-to-LineBasicMaterial) |
 | 23 | `23-Sphere-Packing-3D` | https://nomaan5541.github.io/500-Project-challange/23-Sphere-Packing-3D/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/23-Sphere-Packing-3D) |
-| 24 | `24-Birthday-Animation` | https://nomaan5541.github.io/500-Project-challange/24-Birthday-Animation/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/24-Birthday-Animation) |
 | 25 | `25-Realistic-Globe` | https://nomaan5541.github.io/500-Project-challange/25-Realistic-Globe/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/25-Realistic-Globe) |
 | 26 | `26-Chicken-CSS` | https://nomaan5541.github.io/500-Project-challange/26-Chicken-CSS/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/26-Chicken-CSS) |
 | 27 | `27-Acrobatic-Loading-Animation` | https://nomaan5541.github.io/500-Project-challange/27-Acrobatic-Loading-Animation/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/27-Acrobatic-Loading-Animation) |
@@ -234,7 +246,6 @@ A hands-on daily coding challenge building **500 frontend projects** from scratc
 | 191 | `191-Metaballs-Hero-Section` | https://nomaan5541.github.io/500-Project-challange/191-Metaballs-Hero-Section/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/191-Metaballs-Hero-Section) |
 | 192 | `192-Mars-Landing` | https://nomaan5541.github.io/500-Project-challange/192-Mars-Landing/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/192-Mars-Landing) |
 | 193 | `193-Animated-Download-Button` | https://nomaan5541.github.io/500-Project-challange/193-Animated-Download-Button/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/193-Animated-Download-Button) |
-| 194 | `194-Animated-Gaming-Website-GSAP` | https://nomaan5541.github.io/500-Project-challange/194-Animated-Gaming-Website-GSAP/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/194-Animated-Gaming-Website-GSAP) |
 | 195 | `195-Awesome-Cool-Loading-Animation` | https://nomaan5541.github.io/500-Project-challange/195-Awesome-Cool-Loading-Animation/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/195-Awesome-Cool-Loading-Animation) |
 | 196 | `196-Merry-Christmas-tree-Animation` | https://nomaan5541.github.io/500-Project-challange/196-Merry-Christmas-tree-Animation/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/196-Merry-Christmas-tree-Animation) |
 | 197 | `197-Neural-Glass-Landing` | https://nomaan5541.github.io/500-Project-challange/197-Neural-Glass-Landing/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/197-Neural-Glass-Landing) |
@@ -340,3 +351,11 @@ A hands-on daily coding challenge building **500 frontend projects** from scratc
 | 298 | `298-Mascot-3d-Three-Js` | https://nomaan5541.github.io/500-Project-challange/298-Mascot-3d-Three-Js/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/298-Mascot-3d-Three-Js) |
 | 299 | `299-Now-With-More-Orange` | https://nomaan5541.github.io/500-Project-challange/299-Now-With-More-Orange/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/299-Now-With-More-Orange) |
 | 300 | `300-Select-Base-Color-Picker` | https://nomaan5541.github.io/500-Project-challange/300-Select-Base-Color-Picker/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/300-Select-Base-Color-Picker) |
+| 301 | `301-Stopwatch` | https://nomaan5541.github.io/500-Project-challange/301-Stopwatch/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/301-Stopwatch) |
+| 302 | `302-Sun-Glsl` | https://nomaan5541.github.io/500-Project-challange/302-Sun-Glsl/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/302-Sun-Glsl) |
+| 303 | `303-Svg-Gradient` | https://nomaan5541.github.io/500-Project-challange/303-Svg-Gradient/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/303-Svg-Gradient) |
+| 304 | `304-Text-Reflection-3d` | https://nomaan5541.github.io/500-Project-challange/304-Text-Reflection-3d/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/304-Text-Reflection-3d) |
+| 305 | `305-The-Moon-Album-Cover` | https://nomaan5541.github.io/500-Project-challange/305-The-Moon-Album-Cover/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/305-The-Moon-Album-Cover) |
+| 306 | `306-Umbral` | https://nomaan5541.github.io/500-Project-challange/306-Umbral/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/306-Umbral) |
+| - | `3D Animation Bee` | https://nomaan5541.github.io/500-Project-challange/3D%20Animation%20Bee/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/3D%20Animation%20Bee) |
+| - | `3D Card Animation` | https://nomaan5541.github.io/500-Project-challange/3D%20Card%20Animation/ | [Source](https://github.com/nomaan5541/500-Project-challange/tree/main/3D%20Card%20Animation) |
